@@ -1,0 +1,9 @@
+{
+ "bvType": "room-visibility",
+ "ver": 1,
+ "rooms": [
+  "movie",
+  "rec",
+  "mast"
+ ]
+}
